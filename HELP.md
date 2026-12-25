@@ -4,13 +4,15 @@
 
 ## Which file do I open?
 
-Choose [the Mac installer ZIP](https://github.com/barezbaban/barez-mcp-for-autocad/releases/download/v0.6.5/Barez-MCP-for-AutoCAD-0.6.5-Notarized.zip). In Finder, open Downloads. If you already see **Install Barez MCP for AutoCAD**, open it. Otherwise double-click the ZIP first. The PDF is a guide. The small file ending in .sha256 is optional verification information.
+Choose [the Mac installer ZIP](https://github.com/barezbaban/barez-mcp-for-autocad/releases/download/v0.6.6/Barez-MCP-for-AutoCAD-0.6.6-Notarized.zip). In Finder, open Downloads. If you already see **Install Barez MCP for AutoCAD**, open it. Otherwise double-click the ZIP first. The PDF is a guide. The small file ending in .sha256 is optional verification information.
 
 If you see a folder containing a README and a Python file, you downloaded the source archive. Use the installer link above.
 
 ## macOS won't let me open it
 
-Stop if the publisher is unexpected, the installer looks damaged, or you're asked to weaken security. Keep Gatekeeper enabled. Download a fresh copy from the [official release page](https://github.com/barezbaban/barez-mcp-for-autocad/releases/tag/v0.6.5), extract it locally and verify the publisher. The product is by **Barez Sardar**. Its Apple Developer ID is **Barez Mustafa**.
+Stop if the publisher is unexpected, the installer looks damaged, or you're asked to weaken security. Keep Gatekeeper enabled. Download a fresh copy from the [official release page](https://github.com/barezbaban/barez-mcp-for-autocad/releases/tag/v0.6.6), extract it locally and verify the publisher. The product is by **Barez Sardar**. Its Apple Developer ID is **Barez Mustafa**.
+
+If the bridge says its files changed, stop. Keep your DWGs, settings and custom startup files. Download the [official installer](https://github.com/barezbaban/barez-mcp-for-autocad/releases/tag/v0.6.6) again. If setup refuses to replace an existing file, leave it in place and report the message without including personal paths.
 
 If you still see a warning, ask your Mac administrator for help. [Apple explains these warnings](https://support.apple.com/en-us/102445).
 
@@ -35,7 +37,7 @@ The light reports a connection. You can check an actual drawing with this reques
 
 > Confirm the bridge version. List the open drawing names. Read the units and model space object count on the active tab only. Stop if the tab changes.
 
-Use **local Codex** in ChatGPT for Mac. If this chat reports an old version, save your work, quit ChatGPT completely, reopen it and start a new session. This release should report **0.6.5**. If local Codex is unavailable, check your app and workspace access.
+Use **local Codex** in ChatGPT for Mac. If this chat reports an old version, save your work, quit ChatGPT completely, reopen it and start a new session. This release should report **0.6.6**. If local Codex is unavailable, check your app and workspace access.
 
 ## Commands are disabled or busy
 

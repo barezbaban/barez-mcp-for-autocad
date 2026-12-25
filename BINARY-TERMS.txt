@@ -1,4 +1,4 @@
-Barez MCP for AutoCAD 0.6.5
+Barez MCP for AutoCAD 0.6.6
 Copyright 2026 Barez Sardar. All rights reserved.
 
 You may download the official installer, install it on Macs you control and
@@ -10,6 +10,11 @@ client and its documentation only. This binary license does not grant rights
 to redistribute, sell or modify the proprietary installer, add-ins or server,
 or to use the author's branding to suggest endorsement. It does not restrict
 any rights you have under applicable law or third-party licenses.
+
+The official free release is published by Barez Sardar at
+https://github.com/barezbaban/barez-mcp-for-autocad/releases
+No permission is granted to distribute a renamed copy of the proprietary
+components or to present a modified build as an official release.
 
 The bundled Python runtime is covered by its own licenses. See LICENSE.txt
 and NOTICE.txt in the installed runtime folder. AutoCAD and ChatGPT are

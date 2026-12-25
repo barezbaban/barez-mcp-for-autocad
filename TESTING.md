@@ -2,7 +2,7 @@
 
 # What works in the Mac preview
 
-**v0.6.5** was tested on one Apple silicon Mac with macOS 26.7.1, AutoCAD 2027 and local Codex in the ChatGPT desktop app. This is an early release. Keep backups and start on a practice drawing.
+**v0.6.6** is a free preview for Apple silicon Macs. The release checks used one Mac, temporary user profiles and disposable drawings. Keep backups and start on a practice drawing.
 
 ## What happens when I ask a question?
 
@@ -11,7 +11,18 @@
 3. An AutoCAD add-in reads the selection or works on a specific drawing tab. An object number alone can belong to several drawings, so the tab matters. Some operations use a separate AutoCAD engine to create and reopen a copy instead.
 4. The result goes back to chat. AutoCAD remains the place to inspect the drawing. A separate local WebSocket updates the connection indicator. It carries status, while drawing requests use the local bridge.
 
-## What was checked?
+## What we checked in v0.6.6
+
+| Area | Result |
+| --- | --- |
+| Installer | Apple accepted the signed build. The attached ticket, developer signatures, Gatekeeper and Mac distribution checks passed. We checked a clean installation, a repeat installation and upgrades from v0.6.4 and v0.6.5. |
+| File checks | The bridge refused changed files and copies with a replacement local signature. The optional diagnostic client recognized the final build. |
+| Drawing tools | The local desktop runtime found all 181 tools. AutoCAD 2027 Core Console created and reopened practice drawings. We checked layers, basic geometry, six solids, 52 drafting recipes, 13 revision tools and two array tools. |
+| Panel | The panel passed separate control and connection tests. We have not repeated a full desktop restart, live tab switching, approval prompts or a chat with the model on this release. |
+
+## Earlier desktop checks on v0.6.5
+
+These results and the AutoCAD screenshots are from the previous release. They describe what worked on one Mac with AutoCAD 2027 and local Codex in ChatGPT for Mac.
 
 | Area | Result |
 | --- | --- |
@@ -33,7 +44,7 @@
 
 ## Optional diagnostics for technical users
 
-The installer includes its own runtime. The separate read-only diagnostic script requires Python 3.9 or later and an installed, supported copy of the bridge. It checks the plugin file fingerprint before launching the local helper. It recognizes versions 0.6.5, 0.6.4 and 0.6.3 in that order. From the public repository folder you can run one of these commands.
+The installer includes its own runtime. The separate read-only diagnostic script requires Python 3.9 or later and an installed, supported copy of the bridge. It checks the plugin file fingerprint before launching the local helper. It recognizes versions 0.6.6, 0.6.5, 0.6.4 and 0.6.3 in that order. From the public repository folder you can run one of these commands.
 
 ```sh
 python3 -I cad_client.py status

@@ -11,6 +11,7 @@ import sys
 TOOLS = {"tabs": "list_tabs", "selection": "get_selection"}
 # Only reviewed plugin trees from the published installer format can run.
 TRUSTED = {
+    "0.6.6": "d4e64185df7a8eeb0657f61977aa6427669d01070fbe5cb823988bb81a6117fc",
     "0.6.5": "4dc32d0583b5bb23b39dc387b0200a4f199ec912bd9d3946d8c3c949eb46f0dd",
     "0.6.4": "6cd61dc3c09da03b3dfa035fc5aea040894cfc06c46562f2a9914bac57055122",
     "0.6.3": "161c4a3b50d3c98774cd443870b6c3647a46846d705db8c5dd85d4fa5da0361f",
@@ -48,7 +49,7 @@ def query(command):
     version, host = installed()
     packets = [
         dict(id=1, method="initialize", params=dict(protocolVersion="2025-06-18", capabilities={},
-             clientInfo=dict(name="barez-read-only", version="0.6.5"))),
+             clientInfo=dict(name="barez-read-only", version="0.6.6"))),
         dict(method="notifications/initialized", params={}),
     ]
     if command == "status":
