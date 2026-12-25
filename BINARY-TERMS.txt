@@ -1,0 +1,19 @@
+Barez MCP for AutoCAD 0.6.5
+Copyright 2026 Barez Sardar. All rights reserved.
+
+You may download the official installer, install it on Macs you control and
+use the software with a properly licensed copy of AutoCAD 2027. You may keep
+a backup. Please share the official release link when recommending the app.
+
+The MIT license in the public repository applies to the optional diagnostics
+client and its documentation only. This binary license does not grant rights
+to redistribute, sell or modify the proprietary installer, add-ins or server,
+or to use the author's branding to suggest endorsement. It does not restrict
+any rights you have under applicable law or third-party licenses.
+
+The bundled Python runtime is covered by its own licenses. See LICENSE.txt
+and NOTICE.txt in the installed runtime folder. AutoCAD and ChatGPT are
+separate products governed by their respective providers' terms.
+
+Review generated work and keep backups. The software is supplied as is,
+without warranty to the extent permitted by law.

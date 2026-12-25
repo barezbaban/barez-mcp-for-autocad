@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="284" viewBox="0 0 1280 284" role="img" aria-labelledby="title desc">
+<title id="title">Barez MCP for AutoCAD by Barez Sardar</title>
+<desc id="desc">An orange cube and an architectural plan with a centered doorway, two opposing walls and an opening dimension of 900 millimetres.</desc>
+<defs>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#355360" stroke-width="1" opacity=".6"/></pattern>
+ <pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 11L11 0" stroke="#889daa" stroke-width="1.6"/></pattern>
+</defs>
+<rect width="1280" height="284" rx="18" fill="#102530"/>
+<path d="M654 0H1262Q1280 0 1280 18V266Q1280 284 1262 284H654Z" fill="url(#grid)"/>
+<g transform="translate(56 51) scale(1.5)"><path d="M0 10L18 0 36 10 18 20Z" fill="#ffab60"/><path d="M0 12L17 22V42L0 32Z" fill="#ff752c"/><path d="M19 22L36 12V32L19 42Z" fill="#d7481c"/><path d="M23 25L32 20V30L23 35Z" fill="#ffcf94"/></g>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="135" y="92" fill="#add2d2" font-size="22" font-weight="600" letter-spacing="3">BY BAREZ SARDAR</text>
+<text x="52" y="181" fill="#ffffff" font-size="72" font-weight="700" letter-spacing="-2">Barez MCP</text>
+<text x="55" y="234" fill="#edf4f5" font-size="39" font-weight="400">for AutoCAD</text>
+<g stroke="#d9eeed" stroke-width="2.2" fill="url(#hatch)">
+<path d="M716 174H882V202H716Z M1026 174H1192V202H1026Z"/>
+<path d="M882 174V30H890V174Z" fill="#fd9953" stroke="#fd9953"/>
+<path d="M890 30A144 144 0 0 1 1026 174" stroke="#fd9953" stroke-dasharray="7 5" fill="none"/>
+</g>
+<g stroke="#81ddd5" stroke-width="1.7" fill="none">
+<path d="M882 214V253M1026 214V253M856 239H898M1010 239H1052M874 247L890 231M1018 247L1034 231"/>
+<path d="M954 32V223" stroke-dasharray="14 6 2 6" opacity=".6"/>
+</g>
+<text x="954" y="246" fill="#95e3d9" text-anchor="middle" font-family="Menlo,monospace" font-size="21">900 mm</text>
+</g></svg>
